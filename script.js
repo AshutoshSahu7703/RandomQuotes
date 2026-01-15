@@ -1,0 +1,22 @@
+let arr=["Impossible is for the unwilling.","Stay hungry, stay foolish.","Good artists copy, great artists steal.","Argue with idiots, and you become an idiot.","Be yourself; everyone else is already taken.","Simplicity is the ultimate sophistication.","The journey of a thousand miles begins with one step.","That which does not kill us makes us stronger.","Life is what happens when you're busy making other plans.","When the going gets tough, the tough get going."];
+let btn=document.querySelector('button');
+btn.addEventListener('click',function(){
+    let body=document.querySelector('body');
+    let h1 =document.createElement('h1');
+    let num=Math.floor(Math.random()*arr.length);
+    let c1 =Math.floor(Math.random()*256);
+    let c2 =Math.floor(Math.random()*256);
+    let c3 =Math.floor(Math.random()*256);
+    h1.style.color=`rgb(${c1},${c2},${c3})`;
+    h1.style.position='absolute';
+    h1.innerHTML=arr[num];
+    body.appendChild(h1);
+    let x=Math.floor(Math.random()*80);
+    let y=Math.floor(Math.random()*80);
+    let r=Math.floor(Math.random()*360);
+    let s=Math.floor(Math.random()*3);
+    h1.style.left=x+'%';
+    h1.style.top=y+'%';
+    h1.style.rotate=r+'deg';
+    h1.style.scale=s;
+});
